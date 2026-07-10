@@ -1,0 +1,79 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  font-size: 15px;
+  font-family: "Outfit", sans-serif;
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  background-color: var(--slate-300);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+:root {
+  /* Colors */
+
+  --primary-white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-900: hsl(218, 44%, 22%);
+
+  /* Weights */
+  --normal-w: 400;
+  --bold-w: 700;
+}
+
+main {
+  background-color: var(--primary-white);
+  padding: 1rem;
+  border-radius: 14px;
+  text-align: center;
+
+  max-width: 300px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  justify-content: center;
+  align-items: center;
+
+  img {
+    max-height: 230px;
+    border-radius: inherit;
+  }
+
+  h1 {
+    font-weight: var(--bold-w);
+  }
+
+  p {
+    font-weight: var(--normal-w);
+    color: var(--slate-500);
+  }
+}
