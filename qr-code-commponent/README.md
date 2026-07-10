@@ -7,14 +7,7 @@ Challenge from Frontend Mentor.
 - HTML
 - CSS
 
-## Screenshot
+## Links
 
-<!-- ...
-
-## Live Demo
-
-...
-
-## Frontend Mentor
-
-... -->
+- Live site: https://frontend-practice-dsc3-mu.vercel.app/
+- Repository: https://github.com/DEGB42/frontend-practice/tree/main/qr-code-commponent
